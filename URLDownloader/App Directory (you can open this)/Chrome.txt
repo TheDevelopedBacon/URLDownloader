@@ -1,0 +1,1 @@
+Invoke-WebRequest -Uri "https://yourwebsitehere.com/path-to-the-download-here" -OutFile "C:\Path\file.exe"
